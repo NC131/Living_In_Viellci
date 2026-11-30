@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T20:13:53.102Z",
-  "total_members": 342,
+  "last_updated": "2026-11-30T07:26:59.535Z",
+  "total_members": 343,
   "members": [
     {
       "id": "AYU5cp7nQ",
@@ -265,6 +265,15 @@
     {
       "id": "2aupoDxu9",
       "name": "Landon",
+      "pledge_levels": [
+        "Tourist"
+      ],
+      "is_active": "Tourist",
+      "additional_note": ""
+    },
+    {
+      "id": "vnVqkigPZ",
+      "name": "Luffin",
       "pledge_levels": [
         "Tourist"
       ],
