@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-13T12:45:40.912Z",
-  "total_members": 343,
+  "last_updated": "2026-12-14T07:33:04.173Z",
+  "total_members": 344,
   "members": [
     {
       "id": "AYU5cp7nQ",
@@ -29,6 +29,15 @@
       ],
       "is_active": "Landlord",
       "additional_note": "Bells of love cafe"
+    },
+    {
+      "id": "hLPtRDsbm",
+      "name": "Loser",
+      "pledge_levels": [
+        "Landlord"
+      ],
+      "is_active": "Landlord",
+      "additional_note": ""
     },
     {
       "id": "1WmsPEXvZ",
