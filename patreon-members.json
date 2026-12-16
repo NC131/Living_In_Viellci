@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T09:52:21.645Z",
+  "last_updated": "2026-12-16T05:46:18.787Z",
   "total_members": 344,
   "members": [
     {
@@ -172,15 +172,6 @@
       "additional_note": ""
     },
     {
-      "id": "9gkxllUD9",
-      "name": "0bsev3r",
-      "pledge_levels": [
-        "Tourist"
-      ],
-      "is_active": "Tourist",
-      "additional_note": ""
-    },
-    {
       "id": "XJez62Ybj",
       "name": "Andy Perez",
       "pledge_levels": [
@@ -332,6 +323,15 @@
       "name": "#1SteveFan",
       "pledge_levels": [
         "Citizen"
+      ],
+      "is_active": false,
+      "additional_note": ""
+    },
+    {
+      "id": "9gkxllUD9",
+      "name": "0bsev3r",
+      "pledge_levels": [
+        "Tourist"
       ],
       "is_active": false,
       "additional_note": ""
