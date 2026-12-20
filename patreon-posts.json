@@ -1,8 +1,15 @@
 {
-  "last_updated": "2026-12-20T04:28:19.639Z",
+  "last_updated": "2026-12-20T11:52:09.761Z",
   "total_posts": 10,
   "note": "",
   "posts": [
+    {
+      "title": "Quick post #1: Anniv post delay",
+      "url": "/nc131/posts/quick-post-1-178816420",
+      "thumbnail": "patreon/posts/178816420.png",
+      "date": "2026-12-20T11:30:50.000+00:00",
+      "is_public": true
+    },
     {
       "title": "Special log #1",
       "url": "/nc131/posts/special-log-1-178090298",
@@ -64,13 +71,6 @@
       "url": "/nc131/posts/weekly-log-37-167379324",
       "thumbnail": "patreon/posts/167379324.png",
       "date": "2026-08-22T14:01:11.000+00:00",
-      "is_public": true
-    },
-    {
-      "title": "Weekly log #36",
-      "url": "/nc131/posts/weekly-log-36-165539034",
-      "thumbnail": "patreon/posts/165539034.png",
-      "date": "2026-08-02T12:32:19.000+00:00",
       "is_public": true
     }
   ]
