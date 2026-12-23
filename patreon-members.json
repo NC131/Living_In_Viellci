@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T05:32:43.625Z",
+  "last_updated": "2026-12-23T13:27:45.762Z",
   "total_members": 344,
   "members": [
     {
@@ -491,15 +491,6 @@
       "additional_note": ""
     },
     {
-      "id": "yJ1bX5c2U",
-      "name": "asdfasdf asdfdasfasdfds",
-      "pledge_levels": [
-        "Tourist"
-      ],
-      "is_active": false,
-      "additional_note": ""
-    },
-    {
       "id": "S6PsJx4wr",
       "name": "Ashton Ingle",
       "pledge_levels": [
@@ -954,6 +945,15 @@
     {
       "id": "tYAmALeMD",
       "name": "Diego Chon Aguayo",
+      "pledge_levels": [
+        "Tourist"
+      ],
+      "is_active": false,
+      "additional_note": ""
+    },
+    {
+      "id": "yJ1bX5c2U",
+      "name": "DkSof",
       "pledge_levels": [
         "Tourist"
       ],
