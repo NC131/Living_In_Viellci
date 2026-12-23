@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T22:52:44.043Z",
+  "last_updated": "2026-12-23T05:32:43.625Z",
   "total_members": 344,
   "members": [
     {
@@ -2119,6 +2119,15 @@
       "additional_note": ""
     },
     {
+      "id": "k7DaVYlHA",
+      "name": "NoxyGroup Studio",
+      "pledge_levels": [
+        "Tourist"
+      ],
+      "is_active": false,
+      "additional_note": ""
+    },
+    {
       "id": "mvvaWhIH6",
       "name": "Nuttakit 7841",
       "pledge_levels": [
@@ -2130,15 +2139,6 @@
     {
       "id": "1HyTnUEFl",
       "name": "oan",
-      "pledge_levels": [
-        "Tourist"
-      ],
-      "is_active": false,
-      "additional_note": ""
-    },
-    {
-      "id": "k7DaVYlHA",
-      "name": "ObsidianSignal Studio",
       "pledge_levels": [
         "Tourist"
       ],
