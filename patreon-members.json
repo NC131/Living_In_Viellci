@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T05:40:30.701Z",
-  "total_members": 344,
+  "last_updated": "2026-12-28T16:00:13.618Z",
+  "total_members": 345,
   "members": [
     {
       "id": "AYU5cp7nQ",
@@ -757,6 +757,15 @@
       "name": "Crossy",
       "pledge_levels": [
         "Citizen"
+      ],
+      "is_active": false,
+      "additional_note": ""
+    },
+    {
+      "id": "FUgCs21Mz",
+      "name": "D",
+      "pledge_levels": [
+        "Tourist"
       ],
       "is_active": false,
       "additional_note": ""
