@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:54:57.769Z",
+  "last_updated": "2026-12-31T05:46:29.031Z",
   "total_members": 345,
   "members": [
     {
@@ -2627,15 +2627,6 @@
       "additional_note": ""
     },
     {
-      "id": "aKnvZYHm5",
-      "name": "Star Struck Nook Writings",
-      "pledge_levels": [
-        "Tourist"
-      ],
-      "is_active": false,
-      "additional_note": ""
-    },
-    {
       "id": "gLrV8tYHA",
       "name": "SunFish",
       "pledge_levels": [
@@ -3000,6 +2991,15 @@
     {
       "id": "3BXCI6N0v",
       "name": "Yuki",
+      "pledge_levels": [
+        "Tourist"
+      ],
+      "is_active": false,
+      "additional_note": ""
+    },
+    {
+      "id": "aKnvZYHm5",
+      "name": "Yule Iniko",
       "pledge_levels": [
         "Tourist"
       ],
